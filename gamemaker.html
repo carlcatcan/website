@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dungeon Studio (Game Maker) - carlcatcan</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .container {
+      max-width: 760px;
+      margin: 30px auto;
+      padding: 20px;
+      text-align: left;
+    }
+    .card {
+      background: #1e1e1e;
+      color: #e0e0e0;
+      border: 2px solid #444;
+      border-radius: 8px;
+      padding: 25px;
+      margin-top: 15px;
+    }
+    .download-btn {
+      display: inline-block;
+      padding: 14px 24px;
+      font-size: 16px;
+      font-weight: bold;
+      margin: 15px 0;
+      cursor: pointer;
+    }
+    pre {
+      background: #121212;
+      color: #98c379;
+      padding: 12px;
+      border-radius: 5px;
+      overflow-x: auto;
+      border: 1px solid #333;
+    }
+    ul {
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <a href="index.html"><button>⬅ Back Home</button></a>
+
+    <div class="card">
+      <h1>🛠️ Dungeon Studio (Text Game Maker)</h1>
+      
+      <a href="gamemaker.zip" download="gamemaker.zip">
+        <button class="download-btn">⬇ Download gamemaker.zip (11 Python Files)</button>
+      </a>
+
+      <h2>About</h2>
+      <p>
+        <strong>Dungeon Studio</strong> is a desktop Python app and level editor for building, testing, and exporting text-based escape room and puzzle games—no coding required to build levels.
+      </p>
+
+      <h3>Features</h3>
+      <ul>
+        <li><strong>Play Tab:</strong> Test your levels live with full command support (<code>go</code>, <code>inspect</code>, <code>take</code>, <code>use</code>, <code>craft</code>, <code>solve</code>, <code>inventory</code>).</li>
+        <li><strong>Visual Level Maker:</strong> Create rooms, locked doors, hidden items, riddles, trap/lose rooms, and save checkpoints.</li>
+        <li><strong>Crafting System:</strong> Design custom two-item crafting recipes.</li>
+        <li><strong>Live Level Map:</strong> Automatically draws a grid map of your rooms, exits, locks, and puzzles.</li>
+        <li><strong>Multi-Format Exporter:</strong> Save levels as <code>.json</code>, or export standalone <code>.py</code> scripts, playable <code>.html</code> web games, and desktop apps.</li>
+      </ul>
+
+      <h3>How to Run (Linux Mint / Ubuntu)</h3>
+      <p>1. Unzip <code>gamemaker.zip</code> into a folder.</p>
+      <p>2. Open a terminal in that folder and make sure Tkinter is installed:</p>
+      <pre>sudo apt update && sudo apt install python3-tk -y</pre>
+      <p>3. Launch the studio:</p>
+      <pre>python3 main.py</pre>
+    </div>
+  </div>
+
+</body>
+</html>
